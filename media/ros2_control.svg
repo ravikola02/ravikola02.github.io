@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="ui-monospace, Menlo, monospace">
+  <!-- Generic ros2_control layering (standard architecture), drawn for the portfolio. -->
+  <rect width="800" height="500" fill="#101317"/>
+  <style>
+    .b{fill:#13161b;stroke:#2c333d;stroke-width:1.5}
+    .h{fill:#eceef1;font-size:15px;font-weight:600}.t{fill:#8c95a2;font-size:12px}
+    .acc{stroke:#ffb547}.tea{stroke:#4fd1c5}
+    .flow{stroke:#4fd1c5;stroke-width:2;stroke-dasharray:6 8;animation:f 1.2s linear infinite}
+    .up{stroke:#ffb547;stroke-width:2;stroke-dasharray:6 8;animation:f 1.2s linear infinite reverse}
+    @keyframes f{to{stroke-dashoffset:-28}}
+  </style>
+
+  <text x="40" y="40" class="h">ros2_control stack</text>
+  <text x="40" y="60" class="t">commands flow down, state flows up, in a real-time loop</text>
+
+  <!-- user / ROS 2 -->
+  <rect x="40" y="80" width="720" height="44" rx="8" class="b"/>
+  <text x="60" y="107" class="h">ROS 2 nodes · planners · teleop · RL policy</text>
+
+  <!-- controller manager -->
+  <rect x="40" y="150" width="720" height="120" rx="10" class="b acc"/>
+  <text x="60" y="176" class="h">controller_manager</text>
+  <rect x="60" y="190" width="200" height="60" rx="8" class="b"/><text x="76" y="225" class="t">joint position ctrl</text>
+  <rect x="300" y="190" width="200" height="60" rx="8" class="b"/><text x="316" y="225" class="t">effort / impedance ctrl</text>
+  <rect x="540" y="190" width="200" height="60" rx="8" class="b"/><text x="556" y="225" class="t">custom (MPC, policy)</text>
+
+  <!-- resource manager / hw interface -->
+  <rect x="40" y="300" width="720" height="70" rx="10" class="b tea"/>
+  <text x="60" y="326" class="h">resource_manager · hardware_interface plugins</text>
+  <text x="60" y="350" class="t">command interfaces  ·  state interfaces</text>
+
+  <!-- hardware -->
+  <rect x="40" y="400" width="220" height="60" rx="8" class="b"/><text x="60" y="436" class="t">motor drivers</text>
+  <rect x="290" y="400" width="220" height="60" rx="8" class="b"/><text x="310" y="436" class="t">IMU · encoders</text>
+  <rect x="540" y="400" width="220" height="60" rx="8" class="b"/><text x="560" y="436" class="t">simulation (Gazebo)</text>
+
+  <!-- flows -->
+  <line x1="380" y1="124" x2="380" y2="150" class="flow"/>
+  <line x1="420" y1="150" x2="420" y2="124" class="up"/>
+  <line x1="380" y1="270" x2="380" y2="300" class="flow"/>
+  <line x1="420" y1="300" x2="420" y2="270" class="up"/>
+  <line x1="150" y1="370" x2="150" y2="400" class="flow"/><line x1="400" y1="400" x2="400" y2="370" class="up"/><line x1="650" y1="370" x2="650" y2="400" class="flow"/>
+</svg>

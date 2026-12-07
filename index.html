@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravi Kola — Physical AI, end to end</title>
+<meta name="description" content="Ravi Kola — robotics engineer working on physical AI end to end: hardware, data, models, deployment.">
+<link rel="preload" as="image" href="media/hero_mix.jpg">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="me" href="#about"><img src="media/avatar.jpg" alt="Ravi Kola" width="36" height="36"><span>Ravi Kola</span></a>
+  <nav>
+    <a href="#about">about</a>
+    <a href="#work">work</a>
+    <a href="#code">code</a>
+    <a href="viewer.html">all details</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <video class="hero-bg" autoplay muted loop playsinline preload="auto" poster="media/hero_mix.jpg">
+    <source src="media/hero_mix.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <p class="kicker rise">robotics engineer · M.Sc. RWTH Aachen</p>
+    <h1 class="rise d1">Working on physical AI end to end:<br><span class="grad">hardware, data, models, deployment.</span></h1>
+    <p class="lead rise d2">From PCBs and controllers to data pipelines and robot foundation models, tested on 10+ real robots.</p>
+    <p class="cta rise d3">
+      <a class="btn" href="#work">see the work</a>
+      <a class="btn ghost" href="https://github.com/ravikola02">github ↗</a>
+    </p>
+  </div>
+  <p class="hero-cap">human demo → robot policy (sim) → G1 on hardware → bimanual box folding → egoumi → Stoch3 MPC → Stoch4 → step-over</p>
+  <a class="scroll" href="#work" aria-label="scroll down"></a>
+</section>
+
+<section class="about" id="about">
+  <div class="reveal">
+    <h2>About</h2>
+    <p>M.Sc. Robotic Systems Engineering, RWTH Aachen (2026). Thesis at Schaeffler on adapting robot foundation models with egocentric human video. Before that: legged-robot control at IISc, ros2_control at ARTPARK, Robocon.</p>
+    <p class="muted">ICCAR 2024 paper (co-author) · Indian patent (granted) · English, German (A2), Hindi, Gujarati</p>
+  </div>
+  <dl class="reveal">
+    <dt>learning</dt><dd>π0 / π0.5, GR00T fine-tuning &amp; evaluation, imitation learning, RL, LeRobot</dd>
+    <dt>control</dt><dd>MPC, convex optimisation, state estimation</dd>
+    <dt>systems</dt><dd>PyTorch, JAX, CUDA, ROS 2, ros2_control, MuJoCo, Isaac Sim, Python, C++</dd>
+    <dt>hardware</dt><dd>robot electronics, PCB design, teleoperation rigs</dd>
+  </dl>
+</section>
+
+<section class="range" id="range">
+  <h2 class="reveal">Range <span class="tag">where my time went, per role</span></h2>
+  <div class="heat reveal" id="heat"></div>
+  <p class="note">Self-assessed, not a skill rating. Teal row: 1 = owned largely solo, 0 = team effort.</p>
+</section>
+
+<section class="work" id="work">
+  <h2 class="reveal">Selected work</h2>
+  <div id="cards"></div>
+  <h3 class="sub reveal">Earlier</h3>
+  <div class="earlier" id="earlier"></div>
+</section>
+
+<section class="code" id="code">
+  <h2 class="reveal">Open source</h2>
+  <div class="repos" id="repos"></div>
+</section>
+
+<section class="contact reveal">
+  <h2>Get in touch</h2>
+  <p class="links">
+    <a href="mailto:ravi.kola@rwth-aachen.de">ravi.kola@rwth-aachen.de</a>
+    <a href="https://linkedin.com/in/ravi-kola">linkedin.com/in/ravi-kola</a>
+    <a href="https://github.com/ravikola02">github.com/ravikola02</a>
+  </p>
+</section>
+
+<footer>plain static page · no frameworks · last updated Dec 2026</footer>
+
+<script src="episodes.js"></script>
+<script src="repos.js"></script>
+<script src="home.js" defer></script>
+</body>
+</html>

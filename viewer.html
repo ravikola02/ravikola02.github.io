@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ravi Kola — career dataset viewer</title>
+<meta name="description" content="Ravi Kola's career, browsable as a LeRobot-style dataset of episodes, newest first.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="dot rec"></span>
+    <a href="index.html"><b>ravi_kola</b></a><span class="muted">/career_dataset · lerobot-style viewer</span>
+  </div>
+  <nav>
+    <a href="index.html">← home</a>
+    <a href="https://github.com/ravikola02">github</a>
+    <a href="https://linkedin.com/in/ravi-kola">linkedin</a>
+  </nav>
+</header>
+
+<section class="infojson">
+  <details>
+    <summary><span class="mono">meta/info.json</span> <span class="muted small">— dataset-level summary (click)</span></summary>
+    <pre id="info"></pre>
+  </details>
+</section>
+
+<main class="viewer">
+  <aside class="episodes" id="episodes" aria-label="Episodes, newest first"></aside>
+
+  <section class="stage">
+    <div class="meta">
+      <span class="pill" id="ep-id">episode_000</span>
+      <span class="muted" id="ep-when"></span>
+      <span class="muted" id="ep-len"></span>
+    </div>
+    <h1 id="ep-title"></h1>
+    <p class="where muted" id="ep-where"></p>
+    <p class="task"><span class="muted">task:</span> "<span id="ep-task"></span>"</p>
+    <p class="summary" id="ep-summary"></p>
+
+    <div class="frames" id="ep-media"></div>
+
+    <div class="cols">
+      <div>
+        <h3>actions</h3>
+        <ul id="ep-actions"></ul>
+      </div>
+      <div>
+        <h3>observations <span class="muted">/ outcomes</span></h3>
+        <ul id="ep-obs"></ul>
+        <div class="links" id="ep-links"></div>
+      </div>
+    </div>
+
+    <div class="specs">
+      <div><h3>robot_type</h3><div class="chips" id="ep-robot"></div></div>
+      <div><h3>stack</h3><div class="chips" id="ep-stack"></div></div>
+      <div><h3>tags</h3><div class="chips" id="ep-tags"></div></div>
+    </div>
+
+    <div class="features">
+      <h3>features <span class="muted">— inputs I worked from → what I produced</span></h3>
+      <table>
+        <thead><tr><th>key</th><th>dtype</th></tr></thead>
+        <tbody id="ep-features"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<section class="scrubber" aria-label="Timeline">
+  <div class="controls">
+    <button id="prev" title="newer (←)">⏮</button>
+    <button id="play" title="autoplay (space)">▶</button>
+    <button id="next" title="older (→)">⏭</button>
+    <span class="muted small">newest → oldest · ← → to step · space to autoplay</span>
+  </div>
+  <div class="plot">
+    <div class="labels" id="labels"></div>
+    <div class="grid" id="grid"><div class="cursor" id="cursor"></div></div>
+  </div>
+  <div class="years" id="years"></div>
+  <p class="small muted note">channels = where my time went per episode (self-assessed, 0–1). Not a skill rating.</p>
+</section>
+
+<footer class="small muted">built as a plain static page · <a href="index.html">back to home</a></footer>
+
+<script src="episodes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
