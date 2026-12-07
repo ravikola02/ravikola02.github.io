@@ -31,9 +31,9 @@ a:hover { text-decoration: underline; }
 h1 { margin: 10px 0 4px; font-size: 30px; letter-spacing: -.01em; }
 .task { margin: 0 0 18px; color: var(--acc); }
 
-.frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 22px; }
+.frames { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; margin-bottom: 22px; }
 .frames figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.frames img, .frames video { width: 100%; height: 280px; object-fit: cover; display: block; background: #000; }
+.frames img, .frames video { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #000; }
 .frames figcaption { padding: 6px 10px; font-size: 12px; color: var(--mute); }
 .frames.empty { display: block; padding: 30px; border: 1px dashed var(--line); border-radius: 8px; text-align: center; }
 .frames.diagram { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 26px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
