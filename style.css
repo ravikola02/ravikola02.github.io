@@ -129,3 +129,21 @@ footer { text-align: center; padding: 20px; border-top: 1px solid var(--line); }
   .specs { grid-template-columns: 1fr; }
 }
 .card h3 { font: 600 21px ui-sans-serif, system-ui, sans-serif; text-transform: none; letter-spacing: 0; color: var(--fg); }
+
+/* phones */
+@media (max-width: 600px) {
+  .top { padding: 10px 14px; }
+  .brand .muted { display: none; }
+  .top nav a { margin-left: 12px; }
+  .infojson { padding: 8px 14px; }
+  h1 { font-size: 24px; }
+  .frames { grid-template-columns: 1fr; }
+  .specs { gap: 14px; }
+  .features td, .features th { padding: 5px 4px; font-size: 12px; word-break: break-word; }
+  .features td:last-child, .features th:last-child { width: 56px; }
+  .scrubber { padding: 12px 14px; }
+  .controls .small { display: none; }
+  .plot { grid-template-columns: 84px 1fr; }
+  .labels { font-size: 9px; }
+  .years { margin-left: 94px; font-size: 9px; }
+}

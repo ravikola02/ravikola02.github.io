@@ -123,3 +123,23 @@ footer { text-align: center; padding: 22px; border-top: 1px solid var(--line); f
 .row span:last-child { color: #b9c0c8; }
 .muted { color: var(--mute); }
 @media (max-width: 860px) { .row { grid-template-columns: 1fr; gap: 4px; } }
+
+/* phones */
+@media (max-width: 600px) {
+  section { padding: 0 20px; }
+  .nav { padding: 12px 20px; }
+  .hero { min-height: 88svh; padding: 100px 20px 70px; }
+  .hero h1 { font-size: 34px; }
+  .kicker { font-size: 12px; }
+  .about, .range, .work, .code { padding-top: 56px; }
+  dl, .bd { grid-template-columns: 84px 1fr; }
+  .card { padding: 24px 0; gap: 16px; }
+  .card h3 { font-size: 22px; }
+  .thumb .cap { opacity: 1; font-size: 11px; }
+  .heat { grid-template-columns: 76px repeat(var(--cols), 1fr); gap: 3px; }
+  .row-h { font-size: 10px; padding-right: 6px; }
+  .col-h b { font-size: 11px; }
+  .cell { height: 26px; }
+  .repos { grid-template-columns: 1fr; }
+  .links { gap: 12px; }
+}
