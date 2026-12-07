@@ -15,7 +15,7 @@
     order: "newest first",
     platforms_worked_on: robots,
     channels: CHANNELS,
-    splits: { publications: "ICCAR 2024", patents: "1 (India, granted)", open_source: ["h2r_collection", "egoumi", "h2-xr-teleop"] },
+    splits: { open_source: ["h2r_collection", "egoumi", "h2-xr-teleop"] },
   }, null, 2);
 
   // sidebar
